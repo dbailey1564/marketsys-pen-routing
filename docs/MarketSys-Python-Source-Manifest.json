@@ -1,0 +1,504 @@
+{
+  "prepared": "2026-11-29",
+  "repository": "/home/dbailey1564/Development/marketsys-pen-routing",
+  "scope": "All34 repository scripts/*.py; excludes build artifacts, __pycache__, external tools and Windows standalone sender",
+  "git_baseline": "cbf4b4b",
+  "working_copy_warning": "radio_link.py contains uncommitted led-test changes; other dirty firmware is outside this Python inventory",
+  "files": [
+    {
+      "file": "scripts/analyze_first_upload.py",
+      "sha256": "d55a6df19c38fa0a6363148a83e4dd0388b79860ac811d26f7fb8ba0bce2053b",
+      "lines": 19,
+      "imports": [
+        "json",
+        "pathlib"
+      ],
+      "argument_declarations": [],
+      "category": "Historical offline analysis"
+    },
+    {
+      "file": "scripts/backup_flash.py",
+      "sha256": "d1013f9535861241f0d7fd8c15d3c0e2b3eda59faa16c90be2ee6dcfb1d98c8d",
+      "lines": 88,
+      "imports": [
+        "argparse",
+        "datetime",
+        "hashlib",
+        "json",
+        "os",
+        "pathlib",
+        "re",
+        "subprocess"
+      ],
+      "argument_declarations": [
+        "parser.add_argument('--board', default='prototype-01', choices=['prototype-01'] + [f'proto-node{i}-v1' for i in range(1, 51)])",
+        "parser.add_argument('--expected-uid', help='Expected 24 hex digits: three UID words in displayed order')"
+      ],
+      "category": "SWD read-only backup"
+    },
+    {
+      "file": "scripts/check_addressing.py",
+      "sha256": "32fe884f4ed38fc083db99c8c052026ac55b29ae2980580bb7d2c93c14542231",
+      "lines": 38,
+      "imports": [
+        "pathlib",
+        "re",
+        "secrets",
+        "serial",
+        "time"
+      ],
+      "argument_declarations": [],
+      "category": "Historical live controller test"
+    },
+    {
+      "file": "scripts/check_boot_cancel.py",
+      "sha256": "7f04159e1fc418c9e9bd8ebe859c9268fa8acb5b2ead77e5e06c31e3b47330e5",
+      "lines": 37,
+      "imports": [
+        "argparse",
+        "pathlib",
+        "re",
+        "serial",
+        "time"
+      ],
+      "argument_declarations": [
+        "parser.add_argument('--node',type=int,choices=range(1,51),required=True)"
+      ],
+      "category": "Historical direct-node test"
+    },
+    {
+      "file": "scripts/check_retired_state.py",
+      "sha256": "37b1d6230fc489a0b4e0f3536d1e2e9af25f8cbaf7114ae31e3bd60578dd9b40",
+      "lines": 39,
+      "imports": [
+        "pathlib",
+        "re",
+        "serial",
+        "time"
+      ],
+      "argument_declarations": [],
+      "category": "Historical live controller test"
+    },
+    {
+      "file": "scripts/check_wake_timing.py",
+      "sha256": "e49fc0e3dec90337a325dcde629a7e93031b2d0028235b85cb48d9e0f47b29cf",
+      "lines": 65,
+      "imports": [
+        "json",
+        "pathlib"
+      ],
+      "argument_declarations": [],
+      "category": "Offline timing model"
+    },
+    {
+      "file": "scripts/compare_bootloader.py",
+      "sha256": "9906110ffc4a23a62fa0a4fb17f8e4d3afab315354ae8587687c2fe7e2ef4d9f",
+      "lines": 31,
+      "imports": [
+        "json",
+        "pathlib",
+        "sys"
+      ],
+      "argument_declarations": [],
+      "category": "Offline bootloader comparison"
+    },
+    {
+      "file": "scripts/crc_reference.py",
+      "sha256": "bbd9c285860a17ba56b38a1372b803de512b5c32d790e932ab207a3a1d49957f",
+      "lines": 39,
+      "imports": [
+        "binascii"
+      ],
+      "argument_declarations": [],
+      "category": "Current offline protocol reference"
+    },
+    {
+      "file": "scripts/dev.py",
+      "sha256": "dc4a945da9dcc02b4b6a81cfba08aba88bd9698891c57645835a76563a4e27d2",
+      "lines": 125,
+      "imports": [
+        "argparse",
+        "hashlib",
+        "io",
+        "json",
+        "pathlib",
+        "platform",
+        "subprocess",
+        "tarfile",
+        "urllib"
+      ],
+      "argument_declarations": [
+        "parser.add_argument(\"task\", choices=[\"setup\", \"verify\", \"build-check\", \"sleep-test\", \"indicator-test\", \"radio-node\", \"radio-central\", \"reference-rx\", \"reference-tx\"])",
+        "parser.add_argument(\"--node-id\", type=int, choices=range(1, 51), metavar=\"1..50\")"
+      ],
+      "category": "Build and toolchain management"
+    },
+    {
+      "file": "scripts/draw_node_wiring.py",
+      "sha256": "0a58dfa7e80f15a8bcdfd39a8ac9e91eb5849115f9d86b6b239355c7b306b1fe",
+      "lines": 136,
+      "imports": [
+        "PIL",
+        "math",
+        "pathlib"
+      ],
+      "argument_declarations": [],
+      "category": "Offline hardware drawing generator"
+    },
+    {
+      "file": "scripts/enter_controller_bootloader.py",
+      "sha256": "f2b8bf367a74797f3fdeb7c21e6d166bbb1c13f12998855d2841dfc653f9c9f7",
+      "lines": 20,
+      "imports": [
+        "pathlib",
+        "serial",
+        "time"
+      ],
+      "argument_declarations": [],
+      "category": "Programming preparation"
+    },
+    {
+      "file": "scripts/flow_walkthrough.py",
+      "sha256": "1d6f0ac875e1e506bf3e7f13f8afb67ffd51bd696854b8d9f78f41b5b93fcee0",
+      "lines": 88,
+      "imports": [
+        "argparse",
+        "json",
+        "pathlib",
+        "subprocess",
+        "time"
+      ],
+      "argument_declarations": [
+        "parser.add_argument('action',choices=['plan','start','next','stop','status','auto'])",
+        "parser.add_argument('--interval', type=int, default=15, help='Seconds to hold each verified step in auto mode')",
+        "parser.add_argument('--passes', type=int, default=4, help='Number of complete automatic passes')"
+      ],
+      "category": "Three-node controller-flow demo"
+    },
+    {
+      "file": "scripts/generate_librepcb_node.py",
+      "sha256": "20a738155b181db78ea382a2743ac9ef702b16cd90393f057ebbf9620791f8cf",
+      "lines": 239,
+      "imports": [
+        "csv",
+        "json",
+        "math",
+        "pathlib",
+        "re",
+        "shutil",
+        "uuid"
+      ],
+      "argument_declarations": [],
+      "category": "Offline schematic generator"
+    },
+    {
+      "file": "scripts/lost_ack_test.py",
+      "sha256": "f5e6a98fba8957659b7613a8196a70441bea862d2d5eab1d797850666de2f453",
+      "lines": 95,
+      "imports": [
+        "pathlib",
+        "re",
+        "secrets",
+        "serial",
+        "time"
+      ],
+      "argument_declarations": [],
+      "category": "Historical live fault-injection test"
+    },
+    {
+      "file": "scripts/node1_led.py",
+      "sha256": "f6a8e19ca2ac606b55f4b56961ab479b21772d5a90f5de8ab62722b9ad21c679",
+      "lines": 60,
+      "imports": [
+        "argparse",
+        "pathlib",
+        "serial",
+        "time"
+      ],
+      "argument_declarations": [
+        "parser.add_argument('action', choices=['status', 'off', 'blue', 'red', 'green', 'verify'])"
+      ],
+      "category": "Legacy direct-node LED harness"
+    },
+    {
+      "file": "scripts/node1_states.py",
+      "sha256": "47a60f985530abec49497f2d0fbfc337de7463d30120983fcbe9b19590e0ae0d",
+      "lines": 94,
+      "imports": [
+        "argparse",
+        "pathlib",
+        "re",
+        "serial",
+        "time"
+      ],
+      "argument_declarations": [
+        "parser.add_argument('action', choices=['status', 'verify'] + [s.lower() for s in STATES])"
+      ],
+      "category": "Legacy direct-node seven-state harness"
+    },
+    {
+      "file": "scripts/observe_boot_light_test.py",
+      "sha256": "7bc20d3bac86c5353a3af5265439dca75559bc6a85872d83ec7ae69f854eeb56",
+      "lines": 64,
+      "imports": [
+        "argparse",
+        "json",
+        "pathlib",
+        "re",
+        "serial",
+        "time"
+      ],
+      "argument_declarations": [
+        "parser.add_argument('--node',type=int,choices=range(1,51),required=True)"
+      ],
+      "category": "Historical direct-node startup verification"
+    },
+    {
+      "file": "scripts/observe_sleep_test.py",
+      "sha256": "4dfd2259e286ec6a56c0c23e43d71e7d8bb1bab051de03b28faf37bb163a92db",
+      "lines": 89,
+      "imports": [
+        "json",
+        "pathlib",
+        "re",
+        "serial",
+        "time"
+      ],
+      "argument_declarations": [],
+      "category": "Historical timer-harness observation"
+    },
+    {
+      "file": "scripts/prepare_controller_radio.py",
+      "sha256": "b5a09e7515393ff5dd13e0fff857f7a2612438d848ad5185116380f9f196c4d8",
+      "lines": 25,
+      "imports": [
+        "pathlib",
+        "serial",
+        "time"
+      ],
+      "argument_declarations": [],
+      "category": "Live programming preparation"
+    },
+    {
+      "file": "scripts/prepare_release_050.py",
+      "sha256": "fb78c1d45257499e2a30f493c67e0a34bd035f23103c1f2a7be2d97088f8b656",
+      "lines": 41,
+      "imports": [
+        "hashlib",
+        "json",
+        "pathlib"
+      ],
+      "argument_declarations": [],
+      "category": "Historical offline release packaging"
+    },
+    {
+      "file": "scripts/prepare_release_060.py",
+      "sha256": "540e9c4f697690b0d38aa4f888f265bc76622ad560298c365bcf9afcf51f3218",
+      "lines": 41,
+      "imports": [
+        "hashlib",
+        "json",
+        "pathlib"
+      ],
+      "argument_declarations": [],
+      "category": "Historical offline release packaging"
+    },
+    {
+      "file": "scripts/prepare_release_061.py",
+      "sha256": "77cf9c206e8fdf2de8f6a6808a9369f365bb2a668217d9ad93553d9f31c9ebe9",
+      "lines": 14,
+      "imports": [
+        "hashlib",
+        "json",
+        "pathlib"
+      ],
+      "argument_declarations": [],
+      "category": "Historical offline release packaging"
+    },
+    {
+      "file": "scripts/prepare_release_062.py",
+      "sha256": "fa15133690c378c8a509584379ec00374816f298e9dacf4c3d8a327956021550",
+      "lines": 14,
+      "imports": [
+        "hashlib",
+        "json",
+        "pathlib"
+      ],
+      "argument_declarations": [],
+      "category": "Historical offline release packaging"
+    },
+    {
+      "file": "scripts/prepare_release_070.py",
+      "sha256": "020f14b415d090a2225660bed8be6d7832aea440a65df24f04d6129dd0a6dfe8",
+      "lines": 21,
+      "imports": [
+        "hashlib",
+        "json",
+        "pathlib"
+      ],
+      "argument_declarations": [],
+      "category": "Historical offline release packaging"
+    },
+    {
+      "file": "scripts/query_firmware.py",
+      "sha256": "2c981763c3c09654d6524b5171f9093405e0526faee2c599bf385f1e233fa6d8",
+      "lines": 54,
+      "imports": [
+        "fcntl",
+        "os",
+        "pathlib",
+        "select",
+        "termios",
+        "time"
+      ],
+      "argument_declarations": [],
+      "category": "UART version diagnostic"
+    },
+    {
+      "file": "scripts/radio_link.py",
+      "sha256": "4202326508b8643c892e8164486a4d99dab03d028a03da776f397c7e196b7bca",
+      "lines": 181,
+      "imports": [
+        "argparse",
+        "pathlib",
+        "re",
+        "secrets",
+        "serial",
+        "time"
+      ],
+      "argument_declarations": [
+        "parser.add_argument('action', choices=['node-status', 'central-status', 'led-test', 'off', 'active',\n    'last', 'hold_open', 'full', 'fault', 'poll', 'poll_last', 'poll_all', 'poll_all_last', 'auction-clear', 'faults', 'roster', 'destination', 'flow-status', 'flow-retry', 'sleep', 'wake'])",
+        "parser.add_argument('--node', type=int, choices=range(1, 51), default=1, metavar='1..50')",
+        "parser.add_argument('--token', type=int, help='Explicit transaction token for duplicate tests')"
+      ],
+      "category": "Primary operational command tool"
+    },
+    {
+      "file": "scripts/recover_sleep_test.py",
+      "sha256": "85d29b57185ff41344e494451ab8536f645f3961d815e90af2ee0e14fe8eb9f1",
+      "lines": 51,
+      "imports": [
+        "datetime",
+        "hashlib",
+        "os",
+        "pathlib",
+        "subprocess"
+      ],
+      "argument_declarations": [],
+      "category": "Historical FLASH-WRITING recovery"
+    },
+    {
+      "file": "scripts/restart_radio.py",
+      "sha256": "13639166a4d88d463f103ad08975606a63141c44045af522ee0ca488b95dc5f8",
+      "lines": 20,
+      "imports": [
+        "pathlib",
+        "serial",
+        "time"
+      ],
+      "argument_declarations": [],
+      "category": "Live attached-target restart"
+    },
+    {
+      "file": "scripts/verify_addressed_upload.py",
+      "sha256": "03e083f375a3f06c7857676babb453f44fcfcc7292dbcaa23df8ed55f7d5dcb6",
+      "lines": 53,
+      "imports": [
+        "argparse",
+        "datetime",
+        "hashlib",
+        "json",
+        "os",
+        "pathlib",
+        "re",
+        "subprocess"
+      ],
+      "argument_declarations": [
+        "parser.add_argument('--backup', type=Path, required=True, help='Verified pre-upload backup directory')",
+        "parser.add_argument('--image', type=Path, required=True)",
+        "parser.add_argument('--sha256', required=True)",
+        "parser.add_argument('--expected-uid', required=True)"
+      ],
+      "category": "Parameterized SWD readback verification"
+    },
+    {
+      "file": "scripts/verify_controller_upload.py",
+      "sha256": "069a22f259b890c6e89ff53775d0088db235a3fb8f505f47dabdfbdf2661682b",
+      "lines": 61,
+      "imports": [
+        "argparse",
+        "datetime",
+        "hashlib",
+        "json",
+        "os",
+        "pathlib",
+        "re",
+        "subprocess"
+      ],
+      "argument_declarations": [
+        "parser.add_argument('--sha256', default='daa355302123ccb06d87539379c8ceddf27747442de6d7da45c4bf2734a5593c')"
+      ],
+      "category": "Older controller readback verifier"
+    },
+    {
+      "file": "scripts/verify_first_upload.py",
+      "sha256": "e6cca4be402f037c0a8251d03b97e50c873e6eacff10fecd24ba5367af5e6208",
+      "lines": 52,
+      "imports": [
+        "datetime",
+        "hashlib",
+        "json",
+        "os",
+        "pathlib",
+        "subprocess"
+      ],
+      "argument_declarations": [],
+      "category": "Historical first-upload readback"
+    },
+    {
+      "file": "scripts/verify_node060_runtime.py",
+      "sha256": "51d1b622b57e008baf9c6117b961cff62184b7a51a6f144dc70e51685e77bd95",
+      "lines": 29,
+      "imports": [
+        "pathlib",
+        "re",
+        "serial",
+        "sys",
+        "time"
+      ],
+      "argument_declarations": [],
+      "category": "Historical direct-node runtime test"
+    },
+    {
+      "file": "scripts/verify_node1_upload.py",
+      "sha256": "dba60515487bb23a46a3db91eb0f54e89b14bd30ec8d0fdd76a3087e6293802c",
+      "lines": 59,
+      "imports": [
+        "argparse",
+        "datetime",
+        "hashlib",
+        "json",
+        "os",
+        "pathlib",
+        "subprocess"
+      ],
+      "argument_declarations": [
+        "parser.add_argument('--sha256', default='4260f24e80da0deebdd8ef0a24116cd10a3358bb5ca480bf23bd9ecabdd49e12')",
+        "parser.add_argument('--target', choices=['indicator-test', 'radio-node'], default='indicator-test')"
+      ],
+      "category": "Older Node1 readback verifier"
+    },
+    {
+      "file": "scripts/verify_sleep_test.py",
+      "sha256": "5e09066c37b83249bb890a5ab28682b9d0a0e9440f429c558d74beb51353a972",
+      "lines": 16,
+      "imports": [
+        "hashlib",
+        "pathlib",
+        "subprocess"
+      ],
+      "argument_declarations": [],
+      "category": "Historical sleep-harness readback"
+    }
+  ]
+}
