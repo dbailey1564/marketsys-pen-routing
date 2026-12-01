@@ -1,0 +1,41 @@
+{
+  "head": {
+    "docType": "2",
+    "editorVersion": "6.5.61",
+    "c_para": {
+      "pre": "D?",
+      "name": "BAT54WS_C2991936",
+      "package": "SOD-323_L1.7-W1.3-LS2.6-RD-1",
+      "Supplier": "LCSC",
+      "Supplier Part": "C2991936",
+      "Manufacturer": "CJ(\u6c5f\u82cf\u957f\u7535/\u957f\u6676)",
+      "Manufacturer Part": "BAT54WS",
+      "JLCPCB Part Class": "Extended Part",
+      "Contributor": "lcsc"
+    },
+    "x": 5,
+    "y": 0,
+    "puuid": "cbc41e69a6ab4465bf0454b30546c193",
+    "uuid": "f9264e979846489f818d40743a06f73e",
+    "importFlag": 0,
+    "c_spiceCmd": null,
+    "hasIdFlag": true,
+    "utime": 1795486945
+  },
+  "canvas": "CA~1000~1000~#FFFFFF~yes~#CCCCCC~10~1000~1000~line~5~pixel~1~5~0",
+  "shape": [
+    "P~show~0~2~25~0~0~gge27~0^^25~0^^M 25 0 h -10~#880000^^0~12~3~0~A~end~~~#0000FF^^0~18~-1~0~2~start~~~#0000FF^^0~18~0^^0~M 15 -3 L 12 0 L 15 3",
+    "P~show~0~1~-15~0~180~gge34~0^^-15~0^^M -15 0 h 10~#880000^^0~-2~3~0~K~start~~~#0000FF^^0~-8~-1~0~1~end~~~#0000FF^^0~-8~0^^0~M -5 3 L -2 0 L -5 -3",
+    "PL~-2 -5 -2 -7 0 -7 0 7 2 7 2 5~#880000~1~0~none~gge41~0",
+    "PL~15 0 10 0~#880000~1~0~none~gge44~0",
+    "PL~0 0 -5 0~#880000~1~0~none~gge45~0",
+    "PT~M 10 -7 L 0 0 L 10 7 Z ~#880000~1~0~none~gge49~0~"
+  ],
+  "BBox": {
+    "x": -16,
+    "y": -7,
+    "width": 42,
+    "height": 14
+  },
+  "colors": []
+}

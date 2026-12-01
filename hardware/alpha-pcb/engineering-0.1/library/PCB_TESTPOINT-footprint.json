@@ -1,0 +1,14 @@
+{
+  "head": {
+    "docType": "4",
+    "x": 0,
+    "y": 0,
+    "c_para": {
+      "package": "TESTPOINT_1MM",
+      "Contributor": "MarketSys"
+    }
+  },
+  "shape": [
+    "PAD~ELLIPSE~0~0~3.937008~3.937008~1~~1~0~~0~ggeTPpad~0~~Y~0"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "fill_net": "LED_PLUS",
+  "foreign_net_clearance_mm": 0.15,
+  "removed_unconnected_islands": true,
+  "note": "Geometric fill generation; native CAD review and RF return-path assessment still required."
+}

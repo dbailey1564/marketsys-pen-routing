@@ -1,0 +1,272 @@
+[
+  {
+    "file": "fabrication-review\\led\\led-NPTH.drl",
+    "objects": 2,
+    "bounds_mm": [
+      [
+        1.65,
+        17.65
+      ],
+      [
+        18.35,
+        20.35
+      ]
+    ],
+    "warnings": []
+  },
+  {
+    "file": "fabrication-review\\led\\led-PTH.drl",
+    "objects": 5,
+    "bounds_mm": [
+      [
+        6.500006,
+        5.5
+      ],
+      [
+        13.499994,
+        9.5938
+      ]
+    ],
+    "warnings": []
+  },
+  {
+    "file": "fabrication-review\\led\\led.GBL",
+    "objects": 9,
+    "bounds_mm": [
+      [
+        0.3,
+        0.3
+      ],
+      [
+        19.7,
+        21.7
+      ]
+    ],
+    "warnings": []
+  },
+  {
+    "file": "fabrication-review\\led\\led.GBS",
+    "objects": 4,
+    "bounds_mm": [
+      [
+        6.160056,
+        5.16005
+      ],
+      [
+        13.839944,
+        6.83995
+      ]
+    ],
+    "warnings": []
+  },
+  {
+    "file": "fabrication-review\\led\\led.GKO",
+    "objects": 4,
+    "bounds_mm": [
+      [
+        -0.05,
+        -0.05
+      ],
+      [
+        20.05,
+        22.05
+      ]
+    ],
+    "warnings": []
+  },
+  {
+    "file": "fabrication-review\\led\\led.GTL",
+    "objects": 8,
+    "bounds_mm": [
+      [
+        0.3,
+        0.3
+      ],
+      [
+        19.7,
+        21.7
+      ]
+    ],
+    "warnings": []
+  },
+  {
+    "file": "fabrication-review\\led\\led.GTO",
+    "objects": 46,
+    "bounds_mm": [
+      [
+        6.973133,
+        4.497844
+      ],
+      [
+        14.772152,
+        16.5
+      ]
+    ],
+    "warnings": []
+  },
+  {
+    "file": "fabrication-review\\led\\led.GTP",
+    "objects": 9,
+    "bounds_mm": [
+      [
+        7.960027,
+        12.600003
+      ],
+      [
+        12.039973,
+        15.399997
+      ]
+    ],
+    "warnings": []
+  },
+  {
+    "file": "fabrication-review\\led\\led.GTS",
+    "objects": 10,
+    "bounds_mm": [
+      [
+        6.160056,
+        5.16005
+      ],
+      [
+        13.839944,
+        15.539997
+      ]
+    ],
+    "warnings": []
+  },
+  {
+    "file": "fabrication-review\\main\\main-NPTH.drl",
+    "objects": 4,
+    "bounds_mm": [
+      [
+        1.65,
+        1.65
+      ],
+      [
+        62.35,
+        62.35
+      ]
+    ],
+    "warnings": []
+  },
+  {
+    "file": "fabrication-review\\main\\main-PTH.drl",
+    "objects": 135,
+    "bounds_mm": [
+      [
+        3.0176000000000003,
+        1.9257360000000001
+      ],
+      [
+        61.952799999999996,
+        61.1228
+      ]
+    ],
+    "warnings": []
+  },
+  {
+    "file": "fabrication-review\\main\\main.GBL",
+    "objects": 69,
+    "bounds_mm": [
+      [
+        0.3,
+        0.3
+      ],
+      [
+        63.7,
+        63.7
+      ]
+    ],
+    "warnings": []
+  },
+  {
+    "file": "fabrication-review\\main\\main.GBS",
+    "objects": 19,
+    "bounds_mm": [
+      [
+        5.034889,
+        1.586
+      ],
+      [
+        57.839944,
+        59.83995
+      ]
+    ],
+    "warnings": []
+  },
+  {
+    "file": "fabrication-review\\main\\main.GKO",
+    "objects": 4,
+    "bounds_mm": [
+      [
+        -0.05,
+        -0.05
+      ],
+      [
+        64.05,
+        64.05
+      ]
+    ],
+    "warnings": []
+  },
+  {
+    "file": "fabrication-review\\main\\main.GTL",
+    "objects": 205,
+    "bounds_mm": [
+      [
+        0.3,
+        0.3
+      ],
+      [
+        63.7,
+        63.7
+      ]
+    ],
+    "warnings": []
+  },
+  {
+    "file": "fabrication-review\\main\\main.GTO",
+    "objects": 1933,
+    "bounds_mm": [
+      [
+        0.5,
+        0.5
+      ],
+      [
+        62.444,
+        63.0
+      ]
+    ],
+    "warnings": []
+  },
+  {
+    "file": "fabrication-review\\main\\main.GTP",
+    "objects": 385,
+    "bounds_mm": [
+      [
+        1.373398,
+        1.530036
+      ],
+      [
+        61.469997,
+        60.919999
+      ]
+    ],
+    "warnings": []
+  },
+  {
+    "file": "fabrication-review\\main\\main.GTS",
+    "objects": 356,
+    "bounds_mm": [
+      [
+        1.303398,
+        1.460048
+      ],
+      [
+        61.539997,
+        60.989999
+      ]
+    ],
+    "warnings": []
+  }
+]

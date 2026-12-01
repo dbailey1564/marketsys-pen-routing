@@ -1,0 +1,10 @@
+{
+  "board": "main",
+  "trace_count": 642,
+  "via_count": 116,
+  "open_nets": [],
+  "clearance_errors": [],
+  "mounting_hole_clearance_errors": [],
+  "copper_outside_edge_margin": [],
+  "scope": "Independent geometric check only; not native EasyEDA ERC/DRC or electrical/RF validation"
+}
