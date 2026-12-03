@@ -1,0 +1,51 @@
+{
+  "status": "independent_algorithm_model_and_static_checks_passed",
+  "native_micro_focus_compilation": "NOT_RUN_compiler_unavailable",
+  "hardware_validation": "NOT_RUN",
+  "model_comparison_cases": 506,
+  "dcb_size": 28,
+  "timeouts_size": 20,
+  "vectors": [
+    {
+      "session": 101,
+      "transaction": 1,
+      "pen": 1,
+      "hex": "AA 55 02 10 65 00 00 00 01 00 00 00 01 00 D8 28"
+    },
+    {
+      "session": 3501,
+      "transaction": 3,
+      "pen": 2,
+      "hex": "AA 55 02 10 AD 0D 00 00 03 00 00 00 02 00 9D 74"
+    },
+    {
+      "session": 3502,
+      "transaction": 1,
+      "pen": 1,
+      "hex": "AA 55 02 10 AE 0D 00 00 01 00 00 00 01 00 41 1B"
+    },
+    {
+      "session": 1,
+      "transaction": 1,
+      "pen": 50,
+      "hex": "AA 55 02 10 01 00 00 00 01 00 00 00 32 00 3C 9E"
+    },
+    {
+      "session": 4294967295,
+      "transaction": 4294967295,
+      "pen": 50,
+      "hex": "AA 55 02 10 FF FF FF FF FF FF FF FF 32 00 0E EE"
+    },
+    {
+      "session": 256,
+      "transaction": 65536,
+      "pen": 2,
+      "hex": "AA 55 02 10 00 01 00 00 00 00 01 00 02 00 DB 2C"
+    }
+  ],
+  "source_sha256": {
+    "marketsys-api.cpy": "4f89fa0a69e3989a5ee0b74b172323b058c8317811ffd38f08045959a870f7b2",
+    "MSCONTROLLER.cbl": "7009e179c243894f11fb05f2c26eb3120cbf5979c8ba23fd2aa53143b71fba94",
+    "MSDEMO.cbl": "b4dde81e0b8efdc01170c02432246ce947725e1393c466dcf66edaec624c090e"
+  }
+}
