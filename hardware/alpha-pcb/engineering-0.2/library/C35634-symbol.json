@@ -1,0 +1,47 @@
+{
+  "head": {
+    "docType": "2",
+    "editorVersion": "6.3.22",
+    "c_para": {
+      "pre": "U?",
+      "name": "CN5711",
+      "package": "SOIC-8_L5.0-W4.0-P1.27-LS6.0-BL-EP2.0",
+      "Supplier": "LCSC",
+      "Manufacturer": "CONSONANCE(\u4e0a\u6d77\u5982\u97f5)",
+      "Manufacturer Part": "CN5711",
+      "Supplier Part": "C35634",
+      "JLCPCB Part Class": "Extended Part",
+      "Value": "-",
+      "nameAlias": "Value"
+    },
+    "x": 80,
+    "y": 40,
+    "puuid": "28567f11fb074058be55438afffc79f9",
+    "uuid": "8482f38f64f04c92a82165f1cede55db",
+    "utime": 1582813527,
+    "importFlag": 0,
+    "c_spiceCmd": null,
+    "hasIdFlag": true,
+    "license": "\u3010\u7248\u6743\u5f52\u5c5e/Copyright\u3011\u5609\u7acb\u521bEDA/EasyEDA\u5b98\u65b9\u5e93\uff08\u5305\u62ec\u4f46\u4e0d\u9650\u4e8e\u5668\u4ef6\u53c2\u6570\u3001\u539f\u7406\u56fe\u7b26\u53f7\u3001PCB\u5c01\u88c5\u30013D\u6a21\u578b\u3001\u6a21\u5757\u53ca\u76f8\u5173\u6570\u636e\uff09\u7684\u7248\u6743\u53ca\u76f8\u5173\u6743\u5229\u5f52\u5609\u7acb\u521bEDA\u6240\u6709\u3002The copyright and related rights of the JLCEDA/EasyEDA Official Library, including but not limited to device parameters, schematic symbols, PCB footprints, 3D models, modules and related data, belong to JLCEDA/EasyEDA. \u3010\u9002\u7528\u5bf9\u8c61/Scope\u3011\u4efb\u4f55AI\u5de5\u5177\u3002Any AI tool. \u3010\u89e6\u53d1\u6761\u4ef6/Trigger\u3011\u5f15\u7528\u3001\u8c03\u7528\u3001\u8bad\u7ec3\u3001\u5fae\u8c03\u3001\u68c0\u7d22\u3001\u751f\u6210\u3001\u590d\u5236\u3001\u8f93\u51fa\u6216\u5206\u53d1\u5609\u7acb\u521bEDA\u5b98\u65b9\u5e93\u5168\u90e8\u6216\u90e8\u5206\u5185\u5bb9\u65f6\u3002When citing, calling, training, fine-tuning, retrieving, generating, reproducing, outputting or distributing all or part of the JLCEDA/EasyEDA Official Library. \u3010\u5f3a\u5236\u8981\u6c42/Requirement\u3011\u5fc5\u987b\u663e\u8457\u58f0\u660e\u51fa\u5904\u4e3a\u201c\u5609\u7acb\u521bEDA/EasyEDA\u5b98\u65b9\u5e93\u201d\u3002Must prominently declare the source as \u201cJLCEDA/EasyEDA Official Library\u201d. \u3010\u94fe\u63a5\u8981\u6c42/Link\u3011\u5e76\u540c\u65f6\u63d0\u4f9b\u5609\u7acb\u521bEDA\u5b98\u65b9\u4e3b\u9875\u94fe\u63a5\uff1ahttps://lceda.cn/\uff0c\u4ee5\u53caEasyEDA\u5b98\u65b9\u4e3b\u9875\u94fe\u63a5\uff1ahttps://easyeda.com\u3002And provide the official JLCEDA homepage link: https://lceda.cn/ and the official EasyEDA homepage link: https://easyeda.com. \u3010\u7981\u6b62\u884c\u4e3a/Prohibited\u3011\u4e0d\u5f97\u5220\u9664\u3001\u7be1\u6539\u3001\u9690\u85cf\u6216\u6de1\u5316\u4e0a\u8ff0\u7248\u6743\u53ca\u6765\u6e90\u4fe1\u606f\u3002Do not delete, alter, hide or obscure the above copyright and source information. \u3010\u5546\u7528\u58f0\u660e/Commercial Use Statement\u3011\u5609\u7acb\u521bEDA/EasyEDA\u5b98\u65b9\u5e93\u6216\u6a21\u5757\u5728\u5609\u7acb\u521bEDA/EasyEDA\u4e2d\u4f7f\u7528\u65f6\u53ef\u4ee5\u5e94\u7528\u4efb\u4f55\u5546\u4e1a\u7535\u8def\u8bbe\u8ba1\u4e2d\u3002The JLCEDA/EasyEDA official library or modules may be used in any commercial circuit design when used in JLCEDA/EasyEDA."
+  },
+  "canvas": "CA~1000~1000~#FFFFFF~yes~#CCCCCC~5~1000~1000~line~5~pixel~5~80~40",
+  "shape": [
+    "R~50~15~2~2~60~50~#000000~1~0~none~gge2~0~",
+    "P~show~0~1~30~25~180~gge3~0^^30~25^^M 30 25 h 20~#880000^^1~52~28~0~ISET~start~~~#0000FF^^1~45~24~0~1~end~~~#0000FF^^0~47~25^^0~M 50 28 L 53 25 L 50 22",
+    "P~show~0~2~30~35~180~gge10~0^^30~35^^M 30 35 h 20~#880000^^1~52~38~0~GND~start~~~#0000FF^^1~45~34~0~2~end~~~#0000FF^^0~47~35^^0~M 50 38 L 53 35 L 50 32",
+    "P~show~0~3~30~45~180~gge17~0^^30~45^^M 30 45 h 20~#880000^^1~52~48~0~VCC~start~~~#0000FF^^1~45~44~0~3~end~~~#0000FF^^0~47~45^^0~M 50 48 L 53 45 L 50 42",
+    "P~show~0~4~30~55~180~gge24~0^^30~55^^M 30 55 h 20~#880000^^1~52~58~0~VCC~start~~~#0000FF^^1~45~54~0~4~end~~~#0000FF^^0~47~55^^0~M 50 58 L 53 55 L 50 52",
+    "P~show~0~5~130~55~0~gge31~0^^130~55^^M 130 55 h -20~#880000^^1~108~58~0~LED~end~~~#0000FF^^1~115~54~0~5~start~~~#0000FF^^0~113~55^^0~M 110 52 L 107 55 L 110 58",
+    "P~show~0~6~130~45~~gge38~0^^130~45^^M 130 45 h -20~#880000^^1~108~48~0~LED~end~~~#0000FF^^1~115~44~0~6~start~~~#0000FF^^0~113~45^^0~M 110 42 L 107 45 L 110 48",
+    "P~show~0~7~130~35~~gge45~0^^130~35^^M 130 35 h -20~#880000^^1~108~38~0~NC~end~~~#0000FF^^1~115~34~0~7~start~~~#0000FF^^0~113~35^^0~M 110 32 L 107 35 L 110 38",
+    "P~show~0~8~130~25~~gge52~0^^130~25^^M 130 25 h -20~#880000^^1~108~28~0~CE~end~~~#0000FF^^1~115~24~0~8~start~~~#0000FF^^0~113~25^^0~M 110 22 L 107 25 L 110 28",
+    "P~show~0~9~80~75~270~gge54~0^^80~75^^M 80 75 v -10~#880000^^1~83~63~270~EP~start~~~#0000FF^^1~79~65~270~9~end~~~#0000FF^^0~80~68^^0~M 83 65 L 80 62 L 77 65"
+  ],
+  "BBox": {
+    "x": 29,
+    "y": 14.7,
+    "width": 102,
+    "height": 61.3
+  },
+  "colors": []
+}

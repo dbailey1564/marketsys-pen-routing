@@ -1,0 +1,53 @@
+{
+  "head": {
+    "docType": "2",
+    "editorVersion": "6.3.53",
+    "x": 400,
+    "y": 295,
+    "c_para": {
+      "pre": "U?",
+      "name": "BQ24074RGTR",
+      "package": "QFN-16_L3.0-W3.0-P0.50-TL-EP1.7",
+      "Supplier": "LCSC",
+      "Manufacturer": "TI(\u5fb7\u5dde\u4eea\u5668)",
+      "Manufacturer Part": "BQ24074RGTR",
+      "Supplier Part": "C54313",
+      "JLCPCB Part Class": "Extended Part"
+    },
+    "puuid": "17c514692c5549c7b235395c89b1446f",
+    "uuid": "46a447ef12c94516fb8f06cc747e0133",
+    "utime": 1592054232,
+    "importFlag": 0,
+    "c_spiceCmd": null,
+    "hasIdFlag": true,
+    "license": "\u3010\u7248\u6743\u5f52\u5c5e/Copyright\u3011\u5609\u7acb\u521bEDA/EasyEDA\u5b98\u65b9\u5e93\uff08\u5305\u62ec\u4f46\u4e0d\u9650\u4e8e\u5668\u4ef6\u53c2\u6570\u3001\u539f\u7406\u56fe\u7b26\u53f7\u3001PCB\u5c01\u88c5\u30013D\u6a21\u578b\u3001\u6a21\u5757\u53ca\u76f8\u5173\u6570\u636e\uff09\u7684\u7248\u6743\u53ca\u76f8\u5173\u6743\u5229\u5f52\u5609\u7acb\u521bEDA\u6240\u6709\u3002The copyright and related rights of the JLCEDA/EasyEDA Official Library, including but not limited to device parameters, schematic symbols, PCB footprints, 3D models, modules and related data, belong to JLCEDA/EasyEDA. \u3010\u9002\u7528\u5bf9\u8c61/Scope\u3011\u4efb\u4f55AI\u5de5\u5177\u3002Any AI tool. \u3010\u89e6\u53d1\u6761\u4ef6/Trigger\u3011\u5f15\u7528\u3001\u8c03\u7528\u3001\u8bad\u7ec3\u3001\u5fae\u8c03\u3001\u68c0\u7d22\u3001\u751f\u6210\u3001\u590d\u5236\u3001\u8f93\u51fa\u6216\u5206\u53d1\u5609\u7acb\u521bEDA\u5b98\u65b9\u5e93\u5168\u90e8\u6216\u90e8\u5206\u5185\u5bb9\u65f6\u3002When citing, calling, training, fine-tuning, retrieving, generating, reproducing, outputting or distributing all or part of the JLCEDA/EasyEDA Official Library. \u3010\u5f3a\u5236\u8981\u6c42/Requirement\u3011\u5fc5\u987b\u663e\u8457\u58f0\u660e\u51fa\u5904\u4e3a\u201c\u5609\u7acb\u521bEDA/EasyEDA\u5b98\u65b9\u5e93\u201d\u3002Must prominently declare the source as \u201cJLCEDA/EasyEDA Official Library\u201d. \u3010\u94fe\u63a5\u8981\u6c42/Link\u3011\u5e76\u540c\u65f6\u63d0\u4f9b\u5609\u7acb\u521bEDA\u5b98\u65b9\u4e3b\u9875\u94fe\u63a5\uff1ahttps://lceda.cn/\uff0c\u4ee5\u53caEasyEDA\u5b98\u65b9\u4e3b\u9875\u94fe\u63a5\uff1ahttps://easyeda.com\u3002And provide the official JLCEDA homepage link: https://lceda.cn/ and the official EasyEDA homepage link: https://easyeda.com. \u3010\u7981\u6b62\u884c\u4e3a/Prohibited\u3011\u4e0d\u5f97\u5220\u9664\u3001\u7be1\u6539\u3001\u9690\u85cf\u6216\u6de1\u5316\u4e0a\u8ff0\u7248\u6743\u53ca\u6765\u6e90\u4fe1\u606f\u3002Do not delete, alter, hide or obscure the above copyright and source information. \u3010\u5546\u7528\u58f0\u660e/Commercial Use Statement\u3011\u5609\u7acb\u521bEDA/EasyEDA\u5b98\u65b9\u5e93\u6216\u6a21\u5757\u5728\u5609\u7acb\u521bEDA/EasyEDA\u4e2d\u4f7f\u7528\u65f6\u53ef\u4ee5\u5e94\u7528\u4efb\u4f55\u5546\u4e1a\u7535\u8def\u8bbe\u8ba1\u4e2d\u3002The JLCEDA/EasyEDA official library or modules may be used in any commercial circuit design when used in JLCEDA/EasyEDA."
+  },
+  "canvas": "CA~1000~1000~#FFFFFF~yes~black~5~1000~1000~line~5~pixel~1~400~295",
+  "shape": [
+    "R~360~210~1~1~80~170~#880000~1~0~NONE~rep2~0~",
+    "P~show~0~1~340~330~180~rep3~0^^340~330^^M340,330 h20~#880000^^1~363~333~0~TS~start~~~#0000FF^^1~354~329~0~1~end~~~#0000FF^^0~357~330^^0~M 360 333 L 363 330 L 360 327",
+    "P~show~4~2~340~360~180~rep4~0^^340~360^^M340,360 h20~#880000^^1~363~363~0~BAT~start~~~#0000FF^^1~354~359~0~2~end~~~#0000FF^^0~357~360^^0~M 360 363 L 363 360 L 360 357",
+    "P~show~4~3~340~370~180~rep5~0^^340~370^^M340,370 h20~#880000^^1~363~373~0~BAT~start~~~#0000FF^^1~354~369~0~3~end~~~#0000FF^^0~357~370^^0~M 360 373 L 363 370 L 360 367",
+    "P~show~0~4~460~340~0~rep6~0^^460~340^^M460,340 h-20~#880000^^1~437~343~0~CE#~end~~~#0000FF^^1~446~339~0~4~start~~~#0000FF^^0~443~340^^0~M 440 337 L 437 340 L 440 343",
+    "P~show~0~5~460~300~0~rep7~0^^460~300^^M460,300 h-20~#880000^^1~437~303~0~EN2~end~~~#0000FF^^1~446~299~0~5~start~~~#0000FF^^0~443~300^^0~M 440 297 L 437 300 L 440 303",
+    "P~show~0~6~460~290~0~rep8~0^^460~290^^M460,290 h-20~#880000^^1~437~293~0~EN1~end~~~#0000FF^^1~446~289~0~6~start~~~#0000FF^^0~443~290^^0~M 440 287 L 437 290 L 440 293",
+    "P~show~0~7~460~270~0~rep9~0^^460~270^^M460,270 h-20~#880000^^1~437~273~0~PGOOD#~end~~~#0000FF^^1~446~269~0~7~start~~~#0000FF^^0~443~270^^0~M 440 267 L 437 270 L 440 273",
+    "P~show~4~8~460~370~0~rep10~0^^460~370^^M460,370 h-20~#000000^^1~437~373~0~VSS~end~~~#000000^^1~446~369~0~8~start~~~#000000^^0~443~370^^0~M 440 367 L 437 370 L 440 373",
+    "P~show~0~9~460~250~0~rep11~0^^460~250^^M460,250 h-20~#880000^^1~437~253~0~CHG#~end~~~#0000FF^^1~446~249~0~9~start~~~#0000FF^^0~443~250^^0~M 440 247 L 437 250 L 440 253",
+    "P~show~4~10~460~220~0~rep12~0^^460~220^^M460,220 h-20~#880000^^1~437~223~0~OUT~end~~~#0000FF^^1~446~219~0~10~start~~~#0000FF^^0~443~220^^0~M 440 217 L 437 220 L 440 223",
+    "P~show~4~11~460~230~0~rep13~0^^460~230^^M460,230 h-20~#880000^^1~437~233~0~OUT~end~~~#0000FF^^1~446~229~0~11~start~~~#0000FF^^0~443~230^^0~M 440 227 L 437 230 L 440 233",
+    "P~show~0~12~340~240~180~rep14~0^^340~240^^M340,240 h20~#880000^^1~363~243~0~ILIM~start~~~#0000FF^^1~354~239~0~12~end~~~#0000FF^^0~357~240^^0~M 360 243 L 363 240 L 360 237",
+    "P~show~4~13~340~220~180~rep15~0^^340~220^^M340,220 h20~#880000^^1~363~223~0~IN~start~~~#0000FF^^1~354~219~0~13~end~~~#0000FF^^0~357~220^^0~M 360 223 L 363 220 L 360 217",
+    "P~show~0~14~460~320~0~rep16~0^^460~320^^M460,320 h-20~#880000^^1~437~323~0~TMR~end~~~#0000FF^^1~446~319~0~14~start~~~#0000FF^^0~443~320^^0~M 440 317 L 437 320 L 440 323",
+    "P~show~0~15~340~290~180~rep17~0^^340~290^^M340,290 h20~#880000^^1~363~293~0~ITERM~start~~~#0000FF^^1~354~289~0~15~end~~~#0000FF^^0~357~290^^0~M 360 293 L 363 290 L 360 287",
+    "P~show~0~16~340~310~180~rep18~0^^340~310^^M340,310 h20~#880000^^1~363~313~0~ISET~start~~~#0000FF^^1~354~309~0~16~end~~~#0000FF^^0~357~310^^0~M 360 313 L 363 310 L 360 307",
+    "P~show~4~17~460~360~0~rep19~0^^460~360^^M460,360 h-20~#880000^^1~437~363~0~EP~end~~~#0000FF^^1~446~359~0~17~start~~~#0000FF^^0~443~360^^0~M 440 357 L 437 360 L 440 363"
+  ],
+  "BBox": {
+    "x": 338,
+    "y": 209.5,
+    "width": 124,
+    "height": 170.5
+  },
+  "colors": []
+}

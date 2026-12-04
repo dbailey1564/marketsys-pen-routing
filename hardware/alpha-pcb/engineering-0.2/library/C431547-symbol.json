@@ -1,0 +1,52 @@
+{
+  "head": {
+    "docType": "2",
+    "editorVersion": "6.4.18",
+    "x": 400,
+    "y": 300,
+    "c_para": {
+      "pre": "SW?",
+      "name": "SK12D07VG3_C431547",
+      "package": "SW-TH_SK12D07VG3",
+      "Contributor": "LCSC",
+      "Supplier": "LCSC",
+      "Supplier Part": "C431547",
+      "Manufacturer": "SHOU HAN(\u9996\u97e9)",
+      "Manufacturer Part": "SK12D07VG3",
+      "JLCPCB Part Class": "Extended Part"
+    },
+    "uuid": "ae05f0c679864fe681b40c20c9680008",
+    "puuid": "03505da0a2e843f6a041ff8445fdb871",
+    "importFlag": 0,
+    "c_spiceCmd": null,
+    "hasIdFlag": true,
+    "utime": 1615816751,
+    "license": "\u3010\u7248\u6743\u5f52\u5c5e/Copyright\u3011\u5609\u7acb\u521bEDA/EasyEDA\u5b98\u65b9\u5e93\uff08\u5305\u62ec\u4f46\u4e0d\u9650\u4e8e\u5668\u4ef6\u53c2\u6570\u3001\u539f\u7406\u56fe\u7b26\u53f7\u3001PCB\u5c01\u88c5\u30013D\u6a21\u578b\u3001\u6a21\u5757\u53ca\u76f8\u5173\u6570\u636e\uff09\u7684\u7248\u6743\u53ca\u76f8\u5173\u6743\u5229\u5f52\u5609\u7acb\u521bEDA\u6240\u6709\u3002The copyright and related rights of the JLCEDA/EasyEDA Official Library, including but not limited to device parameters, schematic symbols, PCB footprints, 3D models, modules and related data, belong to JLCEDA/EasyEDA. \u3010\u9002\u7528\u5bf9\u8c61/Scope\u3011\u4efb\u4f55AI\u5de5\u5177\u3002Any AI tool. \u3010\u89e6\u53d1\u6761\u4ef6/Trigger\u3011\u5f15\u7528\u3001\u8c03\u7528\u3001\u8bad\u7ec3\u3001\u5fae\u8c03\u3001\u68c0\u7d22\u3001\u751f\u6210\u3001\u590d\u5236\u3001\u8f93\u51fa\u6216\u5206\u53d1\u5609\u7acb\u521bEDA\u5b98\u65b9\u5e93\u5168\u90e8\u6216\u90e8\u5206\u5185\u5bb9\u65f6\u3002When citing, calling, training, fine-tuning, retrieving, generating, reproducing, outputting or distributing all or part of the JLCEDA/EasyEDA Official Library. \u3010\u5f3a\u5236\u8981\u6c42/Requirement\u3011\u5fc5\u987b\u663e\u8457\u58f0\u660e\u51fa\u5904\u4e3a\u201c\u5609\u7acb\u521bEDA/EasyEDA\u5b98\u65b9\u5e93\u201d\u3002Must prominently declare the source as \u201cJLCEDA/EasyEDA Official Library\u201d. \u3010\u94fe\u63a5\u8981\u6c42/Link\u3011\u5e76\u540c\u65f6\u63d0\u4f9b\u5609\u7acb\u521bEDA\u5b98\u65b9\u4e3b\u9875\u94fe\u63a5\uff1ahttps://lceda.cn/\uff0c\u4ee5\u53caEasyEDA\u5b98\u65b9\u4e3b\u9875\u94fe\u63a5\uff1ahttps://easyeda.com\u3002And provide the official JLCEDA homepage link: https://lceda.cn/ and the official EasyEDA homepage link: https://easyeda.com. \u3010\u7981\u6b62\u884c\u4e3a/Prohibited\u3011\u4e0d\u5f97\u5220\u9664\u3001\u7be1\u6539\u3001\u9690\u85cf\u6216\u6de1\u5316\u4e0a\u8ff0\u7248\u6743\u53ca\u6765\u6e90\u4fe1\u606f\u3002Do not delete, alter, hide or obscure the above copyright and source information. \u3010\u5546\u7528\u58f0\u660e/Commercial Use Statement\u3011\u5609\u7acb\u521bEDA/EasyEDA\u5b98\u65b9\u5e93\u6216\u6a21\u5757\u5728\u5609\u7acb\u521bEDA/EasyEDA\u4e2d\u4f7f\u7528\u65f6\u53ef\u4ee5\u5e94\u7528\u4efb\u4f55\u5546\u4e1a\u7535\u8def\u8bbe\u8ba1\u4e2d\u3002The JLCEDA/EasyEDA official library or modules may be used in any commercial circuit design when used in JLCEDA/EasyEDA."
+  },
+  "canvas": "CA~1000~1000~#FFFFFF~yes~#CCCCCC~10~1000~1000~line~1~pixel~1~400~300",
+  "shape": [
+    "PL~400 281 400 270 410 270 410 285~#880000~1~0~none~gge3~0",
+    "PL~390 285 390 275 400 275 400 286~#880000~1~0~none~gge4~0",
+    "PL~410 300 410 290~#880000~1~0~none~gge5~0",
+    "PL~411 284 409 284 410 286 411 284~#880000~1~0~none~gge6~0",
+    "PL~401 284 399 284 400 286 401 284~#880000~1~0~none~gge7~0",
+    "PL~391 284 389 284 390 286 391 284~#880000~1~0~none~gge8~0",
+    "PL~390 300 390 290~#880000~1~0~none~gge9~0",
+    "PL~400 300 400 290~#880000~1~0~none~gge10~0",
+    "P~show~0~3~410~320~270~gge11~0^^410~320^^M 410 320 v -20~#880000^^0~413~298~270~3~start~~~#0000FF^^1~409~305~270~3~end~~~#0000FF^^0~410~303^^0~M 413 300 L 410 297 L 407 300",
+    "P~show~0~2~400~320~270~gge18~0^^400~320^^M 400 320 v -20~#880000^^0~403~298~270~2~start~~~#0000FF^^1~399~305~270~2~end~~~#0000FF^^0~400~303^^0~M 403 300 L 400 297 L 397 300",
+    "P~show~0~1~390~320~270~gge25~0^^390~320^^M 390 320 v -20~#880000^^0~393~298~270~1~start~~~#0000FF^^1~389~305~270~1~end~~~#0000FF^^0~390~303^^0~M 393 300 L 390 297 L 387 300",
+    "R~386~286~~~8~4~#880000~1~0~none~gge32~0~",
+    "R~396~286~~~8~4~#880000~1~0~none~gge33~0~",
+    "R~406~286~~~8~4~#880000~1~0~none~gge34~0~",
+    "P~show~0~4~420~320~270~gge35~0^^420~320^^M 420 320 v -20~#880000^^0~423~298~270~4~start~~~#0000FF^^1~419~305~270~4~end~~~#0000FF^^0~420~303^^0~M 423 300 L 420 297 L 417 300",
+    "P~show~0~5~380~320~270~gge42~0^^380~320^^M 380 320 v -20~#880000^^0~383~298~270~5~start~~~#0000FF^^1~379~305~270~5~end~~~#0000FF^^0~380~303^^0~M 383 300 L 380 297 L 377 300"
+  ],
+  "BBox": {
+    "x": 369.6,
+    "y": 270,
+    "width": 51.4,
+    "height": 51.1
+  },
+  "colors": []
+}

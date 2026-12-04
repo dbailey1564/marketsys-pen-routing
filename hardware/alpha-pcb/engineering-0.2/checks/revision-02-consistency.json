@@ -1,0 +1,12 @@
+{
+  "revision": "0.2",
+  "checks_passed": [
+    "Only SW_POWER added; previous pin/net assignments preserved",
+    "OFF clamps regulator EN; charger pin/net assignments unchanged",
+    "USB-C and switch on top edge; LED connector on bottom edge",
+    "LED carrier geometry and connectivity unchanged",
+    "Native PCB pad centers agree with routed pad model"
+  ],
+  "main_pad_centers_checked": 361,
+  "scope": "Design consistency only, not physical charging/shutdown or native ERC/DRC verification"
+}

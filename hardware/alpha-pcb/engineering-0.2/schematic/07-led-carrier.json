@@ -1,0 +1,43 @@
+{
+  "head": {
+    "docType": "1",
+    "editorVersion": "6.5.61",
+    "newgId": true,
+    "c_para": {
+      "name": "MarketSys Alpha 07-led-carrier"
+    }
+  },
+  "canvas": "CA~680~1800~#FFFFFF~yes~#CCCCCC~5~680~1800~line~5~pixel~5~0~0",
+  "shape": [
+    "T~L~60~50~0~#000080~Arial~10pt~~~~comment~MarketSys Alpha / 07-led-carrier / engineering review~1~start~ggeTXT0_60_50~0~",
+    "W~180 115 110 115~#008800~1~0~none~ggeW_LED1_3~0",
+    "N~110~115~0~#0000FF~LED_PLUS~ggeN_LED1_3~start~112~112~Arial~7pt~0",
+    "W~180 135 110 135~#008800~1~0~none~ggeW_LED1_4~0",
+    "N~110~135~0~#0000FF~BLUE_K~ggeN_LED1_4~start~112~132~Arial~7pt~0",
+    "W~180 155 110 155~#008800~1~0~none~ggeW_LED1_1~0",
+    "N~110~155~0~#0000FF~LED_PLUS~ggeN_LED1_1~start~112~152~Arial~7pt~0",
+    "W~380 115 450 115~#008800~1~0~none~ggeW_LED1_6~0",
+    "N~450~115~0~#0000FF~GREEN_K~ggeN_LED1_6~start~452~112~Arial~7pt~0",
+    "W~380 135 450 135~#008800~1~0~none~ggeW_LED1_5~0",
+    "N~450~135~0~#0000FF~RED_K~ggeN_LED1_5~start~452~132~Arial~7pt~0",
+    "W~380 155 450 155~#008800~1~0~none~ggeW_LED1_2~0",
+    "N~450~155~0~#0000FF~LED_PLUS~ggeN_LED1_2~start~452~152~Arial~7pt~0",
+    "LIB~280~100~package`LED-ARRAY-SMD_6P-L3.7-W3.5-TL-FD`Supplier`LCSC`Supplier Part`C5137302`Manufacturer Part`TC3535RGBF60-3CSA-E35`spicePre`X`~~0~ggeLED1~~a6f91cd91cd242c79bc61bd29240d614~~0~#@$T~P~200~70~0~#000080~Arial~10pt~~~~comment~LED1~1~start~ggeTXT1_200_70~0~#@$T~N~200~85~0~#000080~Arial~10pt~~~~comment~TC3535RGBF60-3CSA-E35~1~start~ggeTXT1_200_85~0~#@$R~200~100~~~160~70~#880000~1~0~none~ggeBODY_LED1~0#@$P~show~0~3~180~115~180~ggePIN_LED1_3~0^^180~115^^M 180 115 h 20~#880000^^1~205~118~0~3~start~~7pt^^1~188~112~0~3~start~~7pt^^0~180~115^^0~M 180 115#@$P~show~0~4~180~135~180~ggePIN_LED1_4~0^^180~135^^M 180 135 h 20~#880000^^1~205~138~0~4~start~~7pt^^1~188~132~0~4~start~~7pt^^0~180~135^^0~M 180 135#@$P~show~0~1~180~155~180~ggePIN_LED1_1~0^^180~155^^M 180 155 h 20~#880000^^1~205~158~0~1~start~~7pt^^1~188~152~0~1~start~~7pt^^0~180~155^^0~M 180 155#@$P~show~0~6~380~115~0~ggePIN_LED1_6~0^^380~115^^M 380 115 h -20~#880000^^1~355~118~0~6~end~~7pt^^1~372~112~0~6~start~~7pt^^0~380~115^^0~M 380 115#@$P~show~0~5~380~135~0~ggePIN_LED1_5~0^^380~135^^M 380 135 h -20~#880000^^1~355~138~0~5~end~~7pt^^1~372~132~0~5~start~~7pt^^0~380~135^^0~M 380 135#@$P~show~0~2~380~155~0~ggePIN_LED1_2~0^^380~155^^M 380 155 h -20~#880000^^1~355~158~0~2~end~~7pt^^1~372~152~0~2~start~~7pt^^0~380~155^^0~M 380 155",
+    "W~180 275 110 275~#008800~1~0~none~ggeW_J_LED_CARRIER_1~0",
+    "N~110~275~0~#0000FF~LED_PLUS~ggeN_J_LED_CARRIER_1~start~112~272~Arial~7pt~0",
+    "W~180 295 110 295~#008800~1~0~none~ggeW_J_LED_CARRIER_2~0",
+    "N~110~295~0~#0000FF~RED_K~ggeN_J_LED_CARRIER_2~start~112~292~Arial~7pt~0",
+    "W~380 275 450 275~#008800~1~0~none~ggeW_J_LED_CARRIER_3~0",
+    "N~450~275~0~#0000FF~GREEN_K~ggeN_J_LED_CARRIER_3~start~452~272~Arial~7pt~0",
+    "W~380 295 450 295~#008800~1~0~none~ggeW_J_LED_CARRIER_4~0",
+    "N~450~295~0~#0000FF~BLUE_K~ggeN_J_LED_CARRIER_4~start~452~292~Arial~7pt~0",
+    "LIB~280~260~package`CONN-TH_B4B-PH-K-S`Supplier`LCSC`Supplier Part`C131334`Manufacturer Part`B4B-PH-K-S(LF)(SN)`spicePre`X`~~0~ggeJ_LED_CARRIER~~6d59262ca37c4a51accc7244ee40487e~~0~#@$T~P~200~230~0~#000080~Arial~10pt~~~~comment~J_LED_CARRIER~1~start~ggeTXT14_200_230~0~#@$T~N~200~245~0~#000080~Arial~10pt~~~~comment~B4B-PH-K-S(LF)(SN)~1~start~ggeTXT14_200_245~0~#@$R~200~260~~~160~50~#880000~1~0~none~ggeBODY_J_LED_CARRIER~0#@$P~show~0~1~180~275~180~ggePIN_J_LED_CARRIER_1~0^^180~275^^M 180 275 h 20~#880000^^1~205~278~0~1~start~~7pt^^1~188~272~0~1~start~~7pt^^0~180~275^^0~M 180 275#@$P~show~0~2~180~295~180~ggePIN_J_LED_CARRIER_2~0^^180~295^^M 180 295 h 20~#880000^^1~205~298~0~2~start~~7pt^^1~188~292~0~2~start~~7pt^^0~180~295^^0~M 180 295#@$P~show~0~3~380~275~0~ggePIN_J_LED_CARRIER_3~0^^380~275^^M 380 275 h -20~#880000^^1~355~278~0~3~end~~7pt^^1~372~272~0~3~start~~7pt^^0~380~275^^0~M 380 275#@$P~show~0~4~380~295~0~ggePIN_J_LED_CARRIER_4~0^^380~295^^M 380 295 h -20~#880000^^1~355~298~0~4~end~~7pt^^1~372~292~0~4~start~~7pt^^0~380~295^^0~M 380 295"
+  ],
+  "BBox": {
+    "x": 40,
+    "y": 30,
+    "width": 580,
+    "height": 1740
+  },
+  "colors": {}
+}

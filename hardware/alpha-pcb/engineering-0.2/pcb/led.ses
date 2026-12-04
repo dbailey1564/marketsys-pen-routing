@@ -1,0 +1,133 @@
+(session led
+  (base_design led)
+  (placement
+    (resolution um 10)
+    (component PKG_LED1
+      (place LED1 100000 80000 front 0)
+    )
+    (component PKG_J_LED_CARRIER
+      (place J_LED_CARRIER 100000 160000 front 0)
+    )
+  )
+  (was_is
+  )
+  (routes 
+    (resolution um 10)
+    (parser
+    )
+    (library_out 
+      (padstack VIA_06_03
+        (shape
+          (circle F.Cu 6000 0 0)
+        )
+        (shape
+          (circle B.Cu 6000 0 0)
+        )
+        (attach off)
+      )
+      (padstack VIA_06_03
+        (shape
+          (circle F.Cu 6000 0 0)
+        )
+        (shape
+          (circle B.Cu 6000 0 0)
+        )
+        (attach off)
+      )
+    )
+    (network_out 
+      (net LED_PLUS
+        (wire
+          (path F.Cu 1800
+            91717 80000
+            91717 68999
+          )
+        )
+        (wire
+          (path F.Cu 1800
+            91717 91001
+            91717 80000
+          )
+        )
+        (wire
+          (path F.Cu 1800
+            91717 80000
+            97787 80000
+          )
+        )
+        (wire
+          (path F.Cu 1800
+            84300 68999
+            91717 68999
+          )
+        )
+        (wire
+          (path F.Cu 1800
+            84300 91001
+            91717 91001
+          )
+        )
+        (wire
+          (path F.Cu 1800
+            130000 160000
+            130000 71151
+            122281 63432
+            109069 63432
+            97787 74714
+            97787 80000
+          )
+        )
+      )
+      (net BLUE_K
+        (wire
+          (path F.Cu 1800
+            70000 160000
+            70000 136701
+            115700 91001
+          )
+        )
+      )
+      (net RED_K
+        (wire
+          (path F.Cu 1800
+            115700 80000
+            123117 80000
+          )
+        )
+        (wire
+          (path F.Cu 1800
+            120955 125562
+            123117 123400
+            123117 80000
+          )
+        )
+        (wire
+          (path B.Cu 1800
+            110000 160000
+            110000 136517
+            120955 125562
+          )
+        )
+        (via VIA_06_03 120955 125562
+        )
+      )
+      (net GREEN_K
+        (wire
+          (path F.Cu 1800
+            123117 68999
+            126434 72316
+            126434 127744
+            94178 160000
+            90000 160000
+          )
+        )
+        (wire
+          (path F.Cu 1800
+            115700 68999
+            123117 68999
+          )
+        )
+      )
+    )
+  )
+)

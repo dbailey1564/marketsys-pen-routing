@@ -1,0 +1,10 @@
+{
+  "board": "led",
+  "trace_count": 12,
+  "via_count": 1,
+  "open_nets": [],
+  "clearance_errors": [],
+  "mounting_hole_clearance_errors": [],
+  "copper_outside_edge_margin": [],
+  "scope": "Independent geometric check only; not native EasyEDA ERC/DRC or electrical/RF validation"
+}
